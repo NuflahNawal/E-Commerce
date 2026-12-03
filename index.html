@@ -74,7 +74,6 @@
         <main class="container" id="products ">
             <h2 class="section-title fw-bold">Our Products</h2>
 
-            <!-- Category filter buttons -->
             <div class="filters m-5">
                 <a href="index.html"><button class="btn filter-btn active" onclick="filterProducts('all', this)">All</button></a>
                 <a href="fashion.html"><button class="btn filter-btn" onclick="filterProducts('electronics', this)">Fashion</button></a>
@@ -84,7 +83,13 @@
             </div>
     </div>
 
-    <div class="row row-cols-1 md:row-cols-3 g-4">
+    <div class="container">
+        <div id="produtsContainer" class="row row-cols-1 row-cols-md-3 g-4 pt-4">
+
+        </div>
+    </div>
+
+     <div class="row row-cols-1 md:row-cols-3 g-4"> 
         <div class="col">
             <div class="card h-100">
                 <img src="..." class="card-img-top" alt="...">
