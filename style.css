@@ -9,16 +9,18 @@
 
 body {
     background: #F5CBCB;
-    background: radial-gradient(circle, rgba(245, 203, 203, 1) 0%, rgba(224, 141, 141, 1) 100%);
+    background: radial-gradient(circle, rgb(247, 210, 210) 0%, rgb(229, 139, 139) 100%);
 }
 
+/* NAVBAR */
+
 .logo {
-    font-size: 1.7rem;
+    font-size: 2rem;
     font-weight: bold;
     display: inline-block;
 
     background: #f8a1a1;
-    background: radial-gradient(circle, rgb(248, 111, 111) 0%, rgb(192, 97, 97) 100%);
+    background: radial-gradient(circle, rgb(248, 111, 111) 0%, rgb(197, 85, 85) 100%);
 
     -webkit-background-clip: text;
     background-clip: text;
@@ -31,11 +33,18 @@ h1 {
 
 .cart-button {
     background: #f8a1a1;
-    background: radial-gradient(circle, rgb(249, 101, 101) 0%, rgb(247, 138, 138) 100%);
-    padding-left: 20px;
-    padding-right: 20px;
-    padding-top: 10px;
-    padding-bottom: 10px;
+    background: radial-gradient(circle, rgb(250, 122, 122) 0%, rgb(188, 85, 85) 100%);
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.custom-navbar .nav-link {
+    color: #6b2d2d !important; /* Dark Maroon/Brown Text */
+    font-weight: 600;
+    font-size: 1.05rem;
+    transition: color 0.2s ease;
 }
 
 .filter-btn {
@@ -44,4 +53,151 @@ h1 {
     border-radius: 20px;
     cursor: pointer;
     font-size: 15px;
+}
+
+.dropdown {
+    cursor: pointer;
+}
+
+/* ===== FEATURES STRIP ===== */
+.feature-box {
+    background: white;
+    border-radius: 18px;
+    padding: 18px 10px;
+    font-size: 28px;
+    box-shadow: 0 4px 12px rgba(192, 97, 97, 0.2);
+    height: 100%;
+}
+
+.feature-box strong {
+    display: block;
+    font-size: 15px;
+}
+
+.feature-box small {
+    font-size: 12px;
+    color: #8a5a5a;
+}
+
+.section-title {
+    font-size: 2rem;
+}
+
+h2{
+    font-size: 5rem;
+    color: #6b2d2d;
+}
+
+/* ===== CART PANEL ===== */
+.cart-header {
+    background: #f8a1a1;
+    background: radial-gradient(circle, rgb(249, 101, 101) 0%, rgb(247, 138, 138) 100%);
+    color: white;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #fbd5d5;
+}
+
+.cart-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.cart-info {
+    flex: 1;
+    font-size: 14px;
+    line-height: 1.3;
+}
+
+.qty-btn {
+    width: 28px;
+    height: 28px;
+    border: 1px solid #ff8181;
+    background: white;
+    color: #c0392b;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.qty-btn:hover {
+    background: #ff8181;
+    color: white;
+}
+
+.remove-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.cart-bottom {
+    border-top: 2px solid #fbd5d5;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background: #a94f4f;
+    color: #ffeaea;
+    margin-top: 60px;
+}
+
+.footer-logo {
+    font-weight: bold;
+}
+
+.footer h5 {
+    color: white;
+    margin-bottom: 12px;
+}
+
+.footer a {
+    display: block;
+    color: #ffeaea;
+    text-decoration: none;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* Card */
+
+.cart2-button {
+    background: #f8a1a1;
+    background: radial-gradient(circle, rgb(250, 122, 122) 0%, rgb(188, 85, 85) 100%);
+    margin: 10px;
+    width: 170px;
+    padding: 10px;
+    color: white;
+    border: 2px solid #a94f4f;
+    border-radius: 100px;
+}
+
+.product-card{
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;     
+    background-color: #fff;  
+    padding: 10px;     
+}
+
+/* ALERT */
+.swal2-styled {
+    background: #f8a1a1;
+    background: radial-gradient(circle, rgb(250, 122, 122) 0%, rgb(188, 85, 85) 100%);
 }

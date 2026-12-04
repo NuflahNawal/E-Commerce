@@ -122,70 +122,70 @@ var allProducts = {
             brand: "CeraVe",
             name: "Hydrating Facial Cleanser",
             discription: "Gentle, non-foaming daily cleanser with ceramides and hyaluronic acid that cleanses and hydrates without stripping moisture",
-            price: "$9.00"
+            Price: "$9.00"
         },
         serum: {
-            img: "img/SkinCare/The Ordinary Niacinamide 10% + Zinc 1% Serum – For Clear, Smooth & Glowing Skin ✨.jpg",
+            img: "img/SkinCare/zinc serum.jpg",
             brand: "The Ordinary",
             name: "Niacinamide 10% + Zinc 1% Serum",
-            discrption: "High-strength blemish and pore-refining serum that balances excess oil and visibly smooths skin texture.",
-            price: "$12.99"
+            discription: "High-strength blemish and pore-refining serum that balances excess oil and visibly smooths skin texture.",
+            Price: "$12.99"
         },
         sunscreen: {
             img: "img/SkinCare/La Roche-Posay Anthelios SPF 60 Sunscreen for Face and Body.jpg",
             brand: "La Roche-Posay",
             name: "Anthelios Melt-in Milk Sunscreen SPF 60",
             discription: "Fast-absorbing, broad-spectrum SPF 60 sunscreen that leaves skin velvety, hydrated, and protected without a white cast.",
-            price: "$20.00"
+            Price: "$20.00"
         },
         essence: {
             img: "img/SkinCare/COSRX Snail 96 Mucin Essence for Glass Skin _ Hydrating K-Beauty Must-Have.jpg",
             brand: "COSRX",
             name: "Advanced Snail 96 Mucin Power Essence",
             discription: "Lightweight, soothing essence packed with 96% snail secretion filtrate to repair, hydrate, and boost natural glow.",
-            price: "$30.00"
+            Price: "$30.00"
         },
         "skin cleancer": {
-            img: "img/SkinCare/Cetaphil Gentle Skin Cleanser 🧴 _ Gentle Daily Face Wash for All Skin Types.jpg",
+            img: "img/SkinCare/Best Cleanser for saves and Repurchase  - The Only Gentle Cleanser You’ll Ever Need.jpg",
             brand: "Cetaphil",
             name: "Gentle Skin Cleanser",
             discription: "Soap-free, hydrating everyday cleanser formulated to soothe and cleanse sensitive skin without irritation.",
-            price: "$20.00"
+            Price: "$20.00"
         },
         moisturizer: {
             img: "img/SkinCare/Neutrogena Hydro Boost Gel Cream SPF _ Hydrating Face Moisturizer.jpg",
             brand: "Neutrogena",
             name: "Hydro Boost Water Gel Moisturizer",
             discription: "Oil-free, refreshing water-gel moisturizer with hyaluronic acid that locks in hydration for smooth, supple skin.",
-            price: "&25.00"
+            Price: "$25.00"
         },
         toner: {
             img: "img/SkinCare/Glow Tonic Original Size - Exfoliating Glycolic Acid Toner.jpg",
             brand: "Pixi",
             name: "Glow Tonic Exfoliating Toner",
             discription: "Alcohol-free glycolic acid toner that gently exfoliates, brightens dull skin, and refines pores for a radiant glow.",
-            price: "$25.00"
+            Price: "$25.00"
         },
         "micellar water": {
             img: "img/SkinCare/Ad _ Bioderma Hydrabio Micellar Water _ Gentle Makeup Remover for Sensitive Skin.jpg",
             brand: "Bioderma",
             name: "Sensibio H2O Micellar Water",
             discription: "Soothing, no-rinse micellar cleansing water that effortlessly removes makeup and impurities while respecting sensitive skin.",
-            price: "$29.99"
+            Price: "$29.99"
         },
         "brightening serum": {
             img: "img/SkinCare/✨ Garnier Bright Complete Vitamin C Booster Serum – For Glowing, Even Skin.jpg",
             brand: "Garnier",
             name: "SkinActive Vitamin C Brightening Serum",
             discription: "Lightweight antioxidant serum infused with Vitamin C to brighten dark spots and even out skin tone.",
-            price: "$24.00"
+            Price: "$24.00"
         },
         "hydrating serum": {
-            img: "img/SkinCare/COSRX Snail 96 Mucin Essence for Glass Skin _ Hydrating K-Beauty Must-Have.jpg",
+            img: "img/SkinCare/Hyaluronic Acid Serum for Damp Skin Layering — The INKEY List Serum (1 fl oz).jpg",
             brand: "The Inkey List",
             name: "Hyaluronic Acid Hydrating Serum",
             discription: "Ultra-hydrating, fast-absorbing serum that plumps skin, smooths fine lines, and boosts moisture levels all day.",
-            price: "$15.00"
+            Price: "$15.00"
         }
     },
     electronic: {
@@ -194,63 +194,63 @@ var allProducts = {
             brand: "SamSung",
             name: "Galaxy Watch 7 Smartwatch",
             discription: "Sleek everyday smartwatch with advanced health tracking, sleep insights, and seamless smartphone connectivity.",
-            price: "$39.99"
+            Price: "$39.99"
         },
         iPad: {
             img: "img/electronic/pink ipad.jpg",
             brand: "Apple",
             name: "iPad Air (M2) Tablet",
             discription: "Thin, lightweight tablet powered by the blazing-fast M2 chip with a vibrant Liquid Retina display for work and creativity.",
-            price: "$699.00"
+            Price: "$699.00"
         },
         Headphones: {
             img: "img/electronic/Sony WH-1000XM5 Premium Noise Canceling Headphones, Auto NC Optimizer.jpg",
             brand: "Sony",
             name: "WH-1000XM5 Wireless Noise-Canceling Headphones",
             discription: "Ultra-comfortable over-ear headphones delivering industry-leading noise cancellation, crystal-clear calls, and 30-hour battery life.",
-            price: "$129.00"
+            Price: "$129.00"
         },
         "Fitness tracker": {
             img: "img/electronic/Xiaomi Band 8 pro! Xiaomi latest product, hot-selling smart bracelet,new product shipped from China.jpg",
             brand: "Xiaomi",
             name: "Mi Smart Band 8 Fitness Tracker",
             discription: "Sleek, lightweight fitness tracker with an AMOLED display, all-day heart rate monitoring, and 150+ workout modes.",
-            price: "$100.00"
+            Price: "$100.00"
         },
         "Wireless Mouse": {
             img: "img/electronic/Logitech MX Master 3S Wireless Mouse – Graphite _ Premium Productivity Mouse.jpg",
             brand: "ligitech",
             name: "MX Master 3S Wireless Mouse",
             discription: "Ergonomic wireless mouse featuring ultra-quiet clicks, precision tracking on any surface, and fast MagSpeed scrolling",
-            price: "$24.99"
+            Price: "$24.99"
         },
         "Hair Dryer": {
             img: "img/electronic/DYSON.jpg",
             brand: "Dyson",
             name: "Supersonic Hair Dryer",
             discription: "Fast-drying, intelligent hair dryer engineered to protect hair from extreme heat damage while boosting natural shine.",
-            price: "$349.00"
+            Price: "$349.00"
         },
         "Bluetooth Speaker": {
             img: "img/electronic/JBL Flip 6.jpg",
             brand: "JBL",
             name: "Flip 6 Portable Bluetooth Speaker",
             discription: "Compact, waterproof Bluetooth speaker engineered for bold, punchy sound and deep bass wherever you go.",
-            price: "$79.00"
+            Price: "$79.00"
         },
         "Power Bank": {
             img: "img/electronic/power bank.jpg",
             brand: "Anker",
             name: "PowerCore 20,000mAh Portable Power Bank",
             discription: "High-capacity, fast-charging portable power bank that keeps your phone and devices powered up for days.",
-            price: "$29.00"
+            Price: "$29.00"
         },
         "Touchscreen Laptop": {
             img: "img/electronic/Newest Flagship 2019 HP Pavilion x360 15_6_ 2-in-1 FHD IPS Micro-Edge Touchscreen.jpg",
             brand: "HP",
             name: "Pavilion 15 Touchscreen Laptop",
             discription: "Versatile 15.6-inch touchscreen laptop combining smooth everyday performance, crisp visuals, and a sleek portable design.",
-            price: "$649.00"
+            Price: "$649.00"
         }
     },
 }
@@ -258,24 +258,189 @@ var allProducts = {
 var produtsContainer = document.getElementById("produtsContainer")
 
 for (products in allProducts) {
-    // console.log(products, allProducts[products]);
-    for (brands in allProducts[products]) {
-        // console.log(products, allProducts[products][brands]);
-        for (items in allProducts[products][brands]) {
-            // console.log(products, allProducts[products][brands][items]);
-            produtsContainer.innerHTML += `
+
+    for (brand in allProducts[products]) {
+
+        produtsContainer.innerHTML += `
             <div class="row row-cols-1 md:row-cols-3 g-4"> 
         <div class="col">
-            <div class="card h-100">
-                <img src= ${} class="card-img-top" alt="...">
+            <div class="card h-100 product-card">
+                <img src= "${allProducts[products][brand].img}" class="card-img-top" alt="...">
                 <div class="card-body">
-                    <h4 class="card-title">Card title</h4>
-                    <p class="card-text">This is a longer card with supporting text below as a natural lead-in to
-                        additional content. This content is a little bit longer.</p>
+                    <h4 class="card-title">${allProducts[products][brand].brand}</h4>
+                    <h5 class="card-title">${allProducts[products][brand].name}</h5>
+                    <p class="card-text">${allProducts[products][brand].discription}</p>
+                    <h4 class="card-title">${allProducts[products][brand].Price}/- </h4>
                 </div>
+                <button class="cart2-button d-block mx-auto text-light mb-4 mt-0"><b>Add To Cart</b> </button>
+
             </div>
         </div>
         </div>`
-        }
     }
 }
+
+var productsContainer = document.getElementById("produtsContainer")
+var productMenu = document.getElementById("productMenu")
+
+function makeCard(p) {
+    return `
+    <div class="col">
+        <div class="card h-100 product-card">
+            <img src="${p.img}" class="card-img-top" alt="${p.name}">
+            <div class="card-body">
+                <h4 class="card-title">${p.brand}</h4>
+                <h5 class="card-title">${p.name}</h5>
+                <p class="card-text">${p.discription}</p>
+                <h4 class="card-title">${p.Price}/-</h4>
+            </div>
+            <button class="cart2-button d-block mx-auto text-light" onclick="addToCart()"><b>Place Order</b></button>
+        </div>
+    </div>`
+}
+
+productMenu.innerHTML = `<option value="">Select Product</option>`
+for (var category in allProducts) {
+    productMenu.innerHTML += `<option value="${category}">${category.toUpperCase()}</option>`
+}
+
+function productChange() {
+    productsContainer.innerHTML = ""
+
+    if (productMenu.value === "") {
+        for (var category in allProducts) {
+            for (var item in allProducts[category]) {
+                productsContainer.innerHTML += makeCard(allProducts[category][item])
+            }
+        }
+        return
+    }
+
+    var selected = allProducts[productMenu.value]
+    for (var item in selected) {
+        productsContainer.innerHTML += makeCard(selected[item])
+    }
+}
+
+productChange()
+
+function addToCart() {
+    Swal.fire({
+  title: "Your order has been placed successfully! 🎉",
+  icon: "success",
+  draggable: true
+});
+}
+
+
+
+// CARD
+
+// function getProduct(id) {
+//     for (var i = 0; i < products.length; i++) {
+//         if (products[i].id === id) {
+//             return products[i];
+//         }
+//     }
+// }
+
+// function addToCart(productId, button) {
+//     // Is the product already in the cart?
+//     var found = null;
+//     for (var i = 0; i < cart.length; i++) {
+//         if (cart[i].id === productId) {
+//             found = cart[i];
+//         }
+//     }
+
+//     if (found) {
+//         found.quantity = found.quantity + 1;
+//     } else {
+//         cart.push({ id: productId, quantity: 1 });
+//     }
+
+//     updateCart();
+
+//     // Small feedback on the button
+//     button.textContent = "Added ✓";
+//     setTimeout(function () {
+//         button.textContent = "Add to Cart";
+//     }, 1000);
+// }
+
+// // amount is +1 or -1
+// function changeQuantity(productId, amount) {
+//     for (var i = 0; i < cart.length; i++) {
+//         if (cart[i].id === productId) {
+//             cart[i].quantity = cart[i].quantity + amount;
+
+//             if (cart[i].quantity <= 0) {
+//                 cart.splice(i, 1); // remove from the cart
+//             }
+//             break;
+//         }
+//     }
+
+//     updateCart();
+// }
+
+// function removeFromCart(productId) {
+//     for (var i = 0; i < cart.length; i++) {
+//         if (cart[i].id === productId) {
+//             cart.splice(i, 1);
+//             break;
+//         }
+//     }
+
+//     updateCart();
+// }
+
+// // Redraws the cart panel, the total and the cart count
+// function updateCart() {
+//     var cartItems = document.getElementById("cart-items");
+//     cartItems.innerHTML = "";
+
+//     var total = 0;
+//     var count = 0;
+
+//     if (cart.length === 0) {
+//         cartItems.innerHTML = "<p class='text-center mt-5 fs-5'>Your cart is empty 🛒</p>";
+//     }
+
+//     for (var i = 0; i < cart.length; i++) {
+//         var p = getProduct(cart[i].id);
+//         var quantity = cart[i].quantity;
+
+//         total = total + p.price * quantity;
+//         count = count + quantity;
+
+//         cartItems.innerHTML += `
+//             <div class="cart-item">
+//                 <img src="${encodeURI(p.img)}" class="cart-img" alt="${p.name}"
+//                      onerror="this.onerror=null; this.src=placeholder">
+//                 <div class="cart-info">
+//                     <strong>${p.name}</strong><br>
+//                     <small>$${(p.price * quantity).toFixed(2)}</small>
+//                 </div>
+//                 <button class="qty-btn" onclick="changeQuantity(${p.id}, -1)">−</button>
+//                 <span>${quantity}</span>
+//                 <button class="qty-btn" onclick="changeQuantity(${p.id}, 1)">+</button>
+//                 <button class="remove-btn" onclick="removeFromCart(${p.id})">🗑️</button>
+//             </div>
+//         `;
+//     }
+
+//     document.getElementById("cart-total").textContent = "$" + total.toFixed(2);
+//     document.getElementById("cart-count").textContent = count;
+// }
+
+// function checkout() {
+//     if (cart.length === 0) {
+//         alert("Your cart is empty!");
+//         return;
+//     }
+
+//     alert("Thank you for shopping at VibeVault! 💖");
+//     cart = [];
+//     updateCart();
+// }

@@ -6,81 +6,110 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VibeVault</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 
 </head>
 
 <body>
 
-    <nav class="navbar body">
+    <nav class="navbar navbar-expand-lg custom-navbar">
         <div class="container">
-            <a class="navbar-brand">
-                <h1 class="logo">✧ 𝗩𝗶𝗯𝗲𝗩𝗮𝘂𝗹𝘁 ✧</h1>
+            <!-- Brand Logo -->
+            <a class="navbar-brand" href="#">
+                <h1 class="logo m-0">✧ VibeVault ✧</h1>
             </a>
-            <form class="d-flex" role="search">
-                <button class="btn cart-button d-flex ms-auto" onclick="toggeleCar()">🛒 Cart <span
-                        id="cart-count">0</span></button>
-            </form>
+
+            <!-- Mobile Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Links & Right Section -->
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-3">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                    <form d-flex role="search">
+                            <select name="product" id="productMenu" class="btn btn-outline-light" onchange="productChange()"></select>
+                        </form>
+                </ul>
+
+                <!-- Search Bar & Cart Button -->
+                <div class="d-flex align-items-center gap-3">
+                    <!-- <button class="btn cart-button d-flex align-items-center gap-2" onclick="toggeleCar()">
+                        <span>🛒 Cart</span>
+                        <span id="cart-count" class="cart-badge text-danger">0</span>
+                    </button> -->
+                    <button class="btn cart-button text-white fw-bold" data-bs-toggle="offcanvas"
+                    data-bs-target="#cartPanel">
+                    🛒 Cart <span id="cart-count" class="badge">0</span>
+                    </button>
+                </div>
+            </div>
         </div>
     </nav>
-
-    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-autoplay="true">
-        <div class="carousel-inner">
-            <div class="carousel-item active">
-                <img src="img/FashionBackground.jpg" class="d-block w-100 rounded-5" alt="...">
+    <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner ">
+            <div class="carousel-item active" data-bs-interval="5000">
+                <img src="img/FashionBackground.jpg" class="d-block w-100" alt="...">
             </div>
-            <div class="carousel-item">
-                <img src="img/MakeupBackground.jpg" class="d-block w-100 rounded-5" alt="...">
+            <div class="carousel-item" data-bs-interval="5000">
+                <img src="img/MakeupBackground.jpg" class="d-block w-100" alt="...">
             </div>
-            <div class="carousel-item">
-                <img src="img/SkincareBackground.jpg" class="d-block w-100 rounded-5" alt="...">
+            <div class="carousel-item" data-bs-interval="5000">
+                <img src="img/SkincareBackground.jpg" class="d-block w-100" alt="...">
             </div>
-            <div class="carousel-item">
-                <img src="img/gadgetsBackground.jpg" class="d-block w-100 rounded-5" alt="...">
+            <div class="carousel-item" data-bs-interval="5000">
+                <img src="img/gadgetsBackground.jpg" class="d-block w-100" alt="...">
             </div>
         </div>
-        <div class="d-flex justify-content-between align-items-center">
-            <div class="carousel-indicators">
-                <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="0" class="active"
-                    aria-current="true" aria-label="Slide 1"></button>
-                <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="1"
-                    aria-label="Slide 2"></button>
-                <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="2"
-                    aria-label="Slide 3"></button>
-            </div>
-            <div>
-                <button class="btn-icon btn-sm carousel-control-play-pause" type="button"
-                    data-bs-target="#carouselExampleAutoplaying" aria-label="Pause" data-bs-pause-label="Pause"
-                    data-bs-play-label="Play">
-                    <span class="carousel-icon-pause" aria-hidden="true"></span>
-                    <span class="carousel-icon-play" aria-hidden="true"></span>
-                </button>
-                <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleAutoplaying"
-                    data-bs-slide="prev">
-                    <span class="carousel-icon-prev" aria-hidden="true"></span>
-                    <span class="visually-hidden">Previous</span>
-                </button>
-                <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleAutoplaying"
-                    data-bs-slide="next">
-                    <span class="carousel-icon-next" aria-hidden="true"></span>
-                    <span class="visually-hidden">Next</span>
-                </button>
-            </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <div class="container my-4 mt-5">
+        <div class="row row-cols-2 row-cols-lg-4 g-3 text-center">
+            <div class="col"><div class="feature-box">🚚<strong>Free Shipping</strong><small>On orders over $100</small></div></div>
+            <div class="col"><div class="feature-box">🔄<strong>Easy Returns</strong><small>30-day return policy</small></div></div>
+            <div class="col"><div class="feature-box">🔒<strong>Secure Payment</strong><small>100% protected checkout</small></div></div>
+            <div class="col"><div class="feature-box">💬<strong>24/7 Support</strong><small>Always here to help</small></div></div>
         </div>
     </div>
 
     <div class="nav2 text-center m-5">
         <main class="container" id="products ">
-            <h2 class="section-title fw-bold">Our Products</h2>
+            <h2 class="section-title fw-bold fs-1 text">Our Products</h2>
 
-            <div class="filters m-5">
-                <a href="index.html"><button class="btn filter-btn active" onclick="filterProducts('all', this)">All</button></a>
-                <a href="fashion.html"><button class="btn filter-btn" onclick="filterProducts('electronics', this)">Fashion</button></a>
-                <a href="makeup.html"><button class="btn filter-btn" onclick="filterProducts('fashion', this)">Costamics</button></a>
-                <a href="skincare.html"><button class="btn filter-btn" onclick="filterProducts('home', this)">Skin Care</button></a>
-                <a href="tech.html"><button class="btn filter-btn" onclick="filterProducts('home', this)">Electronics</button></a>
-            </div>
+            <!-- <div class="filters m-5">
+                <a href="index.html"><button class=" filter-btn"
+                        onclick="filterProducts('all', this)">All</button></a>
+                <a href="fashion.html"><button class=" filter-btn"
+                        onclick="filterProducts('electronics', this)">Fashion</button></a>
+                <a href="makeup.html"><button class=" filter-btn"
+                        onclick="filterProducts('fashion', this)">Costamics</button></a>
+                <a href="skincare.html"><button class=" filter-btn" onclick="filterProducts('home', this)">Skin
+                        Care</button></a>
+                <a href="tech.html"><button class="filter-btn"
+                        onclick="filterProducts('home', this)">Electronics</button></a>
+            </div> -->
     </div>
 
     <div class="container">
@@ -89,53 +118,63 @@
         </div>
     </div>
 
-     <div class="row row-cols-1 md:row-cols-3 g-4"> 
-        <div class="col">
-            <div class="card h-100">
-                <img src="..." class="card-img-top" alt="...">
-                <div class="card-body">
-                    <h4 class="card-title">Card title</h4>
-                    <p class="card-text">This is a longer card with supporting text below as a natural lead-in to
-                        additional content. This content is a little bit longer.</p>
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer pt-5" id="contact">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <h3 class="footer-logo">✧ VibeVault ✧</h3>
+                    <p>Your one-stop shop for fashion, makeup, skin care and the latest electronics.</p>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h5>Shop</h5>
+                    <a href="#products" onclick="setCategory('fashion')">Fashion</a>
+                    <a href="#products" onclick="setCategory('makeup')">Makeup</a>
+                    <a href="#products" onclick="setCategory('skincare')">Skin Care</a>
+                    <a href="#products" onclick="setCategory('electronics')">Electronics</a>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h5>Help</h5>
+                    <a href="#">Shipping</a>
+                    <a href="#">Returns</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">Track Order</a>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h5>Contact Us</h5>
+                    <p class="mb-1">📧 hello@vibevault.com</p>
+                    <p class="mb-1">📞 +92 300 1234567</p>
+                    <p>📍 Karachi, Pakistan</p>
                 </div>
             </div>
+            <p class="text-center border-top pt-3 mt-3 mb-0 pb-3">© 2026 VibeVault. All rights reserved.</p>
         </div>
-        <div class="col">
-            <div class="card h-100">
-                <img src="..." class="card-img-top" alt="...">
-                <div class="card-body">
-                    <h4 class="card-title">Card title</h4>
-                    <p class="card-text">This is a short card.</p>
-                </div>
-            </div>
-        </div>
-        <div class="col">
-            <div class="card h-100">
-                <img src="..." class="card-img-top" alt="...">
-                <div class="card-body">
-                    <h4 class="card-title">Card title</h4>
-                    <p class="card-text">This is a longer card with supporting text below as a natural lead-in to
-                        additional content.</p>
-                </div>
-            </div>
-        </div>
-        <div class="col">
-            <div class="card h-100">
-                <img src="..." class="card-img-top" alt="...">
-                <div class="card-body">
-                    <h4 class="card-title">Card title</h4>
-                    <p class="card-text">This is a longer card with supporting text below as a natural lead-in to
-                        additional content. This content is a little bit longer.</p>
-                </div>
-            </div>
-        </div>
-    </div>
+    </footer>
 
+    <!-- <div class="offcanvas offcanvas-end" tabindex="-1" id="cartPanel">
+        <div class="offcanvas-header cart-header">
+            <h5 class="offcanvas-title fw-bold">🛒 Your Cart</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
 
+        <div class="offcanvas-body d-flex flex-column">
+             Cart items (added by app.js) -->
+            <!-- <div id="cart-items" class="flex-grow-1"></div>
 
-    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+            <div class="cart-bottom pt-3">
+                <p class="fs-5 fw-bold d-flex justify-content-between">
+                    <span>Total:</span>
+                    <span id="cart-total">$0.00</span>
+                </p>
+                <button class="btn cart-button text-white w-100 fw-bold" onclick="checkout()">Checkout</button>
+            </div>
+        </div>
+    </div>  -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
         crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script src="app.js"></script>
 </body>
 
