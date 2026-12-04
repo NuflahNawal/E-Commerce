@@ -7,6 +7,13 @@ var allProducts = {
             discription: "Modern oversized black hooded jacket featuring a stylish asymmetric snap-button front, high neck collar, and deep side pockets.",
             Price: "$79.99",
         },
+        "Long Coat": {
+            img: "img/Fashion/longCoat.jpg",
+            brand: "Zara",
+            name: "Tailored Double-Breasted Long Coat",
+            discription: "Classic black double-breasted trench coat featuring sharp notched lapels, buttoned cuffs, and a flattering tailored waist.",
+            Price: "$120.99",
+        },
         dress: {
             img: "img/Fashion/Elegant Navy Bow Dress💗🦋.jpg",
             brand: "Mango",
@@ -294,7 +301,7 @@ function makeCard(p) {
                 <p class="card-text">${p.discription}</p>
                 <h4 class="card-title">${p.Price}/-</h4>
             </div>
-            <button class="cart2-button d-block mx-auto text-light" onclick="addToCart()"><b>Place Order</b></button>
+            <button class="cart2-button d-block mx-auto text-light mb-4 mt-0" onclick="addToCart()"><b>Place Order</b></button>
         </div>
     </div>`
 }

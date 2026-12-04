@@ -201,3 +201,20 @@ h2{
     background: #f8a1a1;
     background: radial-gradient(circle, rgb(250, 122, 122) 0%, rgb(188, 85, 85) 100%);
 }
+
+.img {
+    width: 50px;
+}
+
+/* SIDEBAR */
+
+#sidebar {
+    background-color: #e5acac;
+    margin: 50px;
+    height: 300px;
+    width: 100px;
+    transform: scale(1.1);
+    transform: 1;
+    box-shadow: #8a5a5a;
+    border-radius: 10px;
+}
