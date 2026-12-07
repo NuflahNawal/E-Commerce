@@ -262,34 +262,16 @@ var allProducts = {
     },
 }
 
-var produtsContainer = document.getElementById("produtsContainer")
 
-for (products in allProducts) {
-
-    for (brand in allProducts[products]) {
-
-        produtsContainer.innerHTML += `
-            <div class="row row-cols-1 md:row-cols-3 g-4"> 
-        <div class="col">
-            <div class="card h-100 product-card">
-                <img src= "${allProducts[products][brand].img}" class="card-img-top" alt="...">
-                <div class="card-body">
-                    <h4 class="card-title">${allProducts[products][brand].brand}</h4>
-                    <h5 class="card-title">${allProducts[products][brand].name}</h5>
-                    <p class="card-text">${allProducts[products][brand].discription}</p>
-                    <h4 class="card-title">${allProducts[products][brand].Price}/- </h4>
-                </div>
-                <button class="cart2-button d-block mx-auto text-light mb-4 mt-0"><b>Add To Cart</b> </button>
-
-            </div>
-        </div>
-        </div>`
-    }
-}
-
-var productsContainer = document.getElementById("produtsContainer")
+// ===== HTML ELEMENTS =====
+var productsContainer = document.getElementById("productsContainer")
 var productMenu = document.getElementById("productMenu")
+var sidebar = document.querySelector("#sidebar")
 
+var currentCategory = ""
+var currentBrands = []
+
+// ===== FUNCTIONS =====
 function makeCard(p) {
     return `
     <div class="col">
@@ -306,38 +288,245 @@ function makeCard(p) {
     </div>`
 }
 
-productMenu.innerHTML = `<option value="">Select Product</option>`
-for (var category in allProducts) {
-    productMenu.innerHTML += `<option value="${category}">${category.toUpperCase()}</option>`
+// brand khali ho to category ke saare products, warna sirf us brand ke
+function addCards(category, brand) {
+    for (var item in allProducts[category]) {
+        var p = allProducts[category][item]
+        if (!brand || p.brand === brand) {
+            productsContainer.innerHTML += makeCard(p)
+        }
+    }
 }
 
+function closeSidebar() {
+    sidebar.style.display = "none"
+}
+
+// Sidebar mein selected category ke brands
+function filterProducts(category) {
+    currentCategory = category
+    currentBrands = []
+
+    for (var item in allProducts[category]) {
+        var b = allProducts[category][item].brand
+        if (currentBrands.indexOf(b) === -1) {
+            currentBrands.push(b)
+        }
+    }
+
+    sidebar.innerHTML = `
+        <button class="btn btn-outline-secondary mt-3 w-100 mb-3" onclick="closeSidebar()">✕ Close</button>
+        <h4 class="mb-3 text-center">${category.toUpperCase()}</h4>
+        <button class="btn btn-outline-light w-100 mb-3 text-center" onclick="filterBrands(-1)">ALL BRANDS</button>`
+
+    for (var i = 0; i < currentBrands.length; i++) {
+        sidebar.innerHTML += `
+        <h6 class="btn btn-outline-light w-100 mb-3 text-center" onclick="filterBrands(${i})">${currentBrands[i].toUpperCase()}</h6>`
+    }
+
+    sidebar.style.display = "block"
+}
+
+// Brand button par click
+function filterBrands(index) {
+    var brand = index === -1 ? "" : currentBrands[index]
+    productsContainer.innerHTML = ""
+    addCards(currentCategory, brand)
+}
+
+// Category dropdown change
 function productChange() {
     productsContainer.innerHTML = ""
+    var selected = productMenu.value
 
-    if (productMenu.value === "") {
-        for (var category in allProducts) {
-            for (var item in allProducts[category]) {
-                productsContainer.innerHTML += makeCard(allProducts[category][item])
-            }
+    if (selected === "") {
+        for (var c in allProducts) {
+            addCards(c, "")
         }
-        return
-    }
-
-    var selected = allProducts[productMenu.value]
-    for (var item in selected) {
-        productsContainer.innerHTML += makeCard(selected[item])
+        closeSidebar()
+    } else {
+        addCards(selected, "")
+        filterProducts(selected)
     }
 }
 
+// ===== DROPDOWN FILL + START =====
+productMenu.innerHTML = `<option value="">All Products</option>`
+for (var cat in allProducts) {
+    productMenu.innerHTML += `<option value="${cat}">${cat.toUpperCase()}</option>`
+}
+
+closeSidebar()
 productChange()
 
 function addToCart() {
     Swal.fire({
-  title: "Your order has been placed successfully! 🎉",
-  icon: "success",
-  draggable: true
-});
+        title: "Your order has been placed successfully! 🎉",
+        icon: "success",
+        draggable: true
+    });
 }
+
+
+
+
+
+
+
+
+
+
+
+
+// // HTML ELEMENT
+
+// var productsContainer = document.getElementById("productsContainer")
+
+// // ALL FUNCTIONS
+
+// for (products in allProducts) {
+//     for (brand in allProducts[products]) {
+//         productsContainer.innerHTML += `
+//             <div class="row row-cols-1 md:row-cols-3 g-4"> 
+//         <div class="col">
+//             <div class="card h-100 product-card">
+//                 <img src= "${allProducts[products][brand].img}" class="card-img-top" alt="...">
+//                 <div class="card-body">
+//                     <h4 class="card-title">${allProducts[products][brand].brand}</h4>
+//                     <h5 class="card-title">${allProducts[products][brand].name}</h5>
+//                     <p class="card-text">${allProducts[products][brand].discription}</p>
+//                     <h4 class="card-title">${allProducts[products][brand].Price}/- </h4>
+//                 </div>
+//                 <button class="cart2-button d-block mx-auto text-light mb-4 mt-0"><b>Add To Cart</b> </button>
+
+//             </div>
+//         </div>
+//         </div>`
+//     }
+// }
+
+// function makeCard(p) {
+//     return `
+//     <div class="col">
+//         <div class="card h-100 product-card">
+//             <img src="${p.img}" class="card-img-top" alt="${p.name}">
+//             <div class="card-body">
+//                 <h4 class="card-title">${p.brand}</h4>
+//                 <h5 class="card-title">${p.name}</h5>
+//                 <p class="card-text">${p.discription}</p>
+//                 <h4 class="card-title">${p.Price}/-</h4>
+//             </div>
+//             <button class="cart2-button d-block mx-auto text-light mb-4 mt-0" onclick="addToCart()"><b>Place Order</b></button>
+//         </div>
+//     </div>`
+// }
+
+// productMenu.innerHTML = `<option value="">Select Product</option>`
+// for (var category in allProducts) {
+//     productMenu.innerHTML += `<option value="${category}">${category.toUpperCase()}</option>`
+// }
+
+
+// var prductMenu = document.getElementById("productMenu")
+
+// function productChange() {
+//     productsContainer.innerHTML = ""
+
+//     if (productMenu.value === "") {
+//         for (var category in allProducts) {
+//             for (var item in allProducts[category]) {
+//                 productsContainer.innerHTML += makeCard(allProducts[category][item])
+//             }
+//         }
+//         return
+//     }
+
+//     var selected = allProducts[productMenu.value]
+//     for (var item in selected) {
+//         productsContainer.innerHTML += makeCard(selected[item])
+//     }
+// }
+
+// productChange()
+
+// var sidebar = document.querySelector("#sidebar")
+
+// sidebar.style.display = "none"
+// function filterProcuts() {
+//     sidebar.style.display = "block"
+//     sidebar.innerHTML = ""
+//     productsContainer.innerHTML = ""
+//     for (brands in allProducts[prductMenu.value]) {
+//         sidebar.innerHTML += `
+//          <button onclick="filterBrands('${brands}')" class="btn btn-success w-100">${brands.toUpperCase()}</button> `
+//         // console.log(allProducts[productMenu.value][brands]);
+
+//         for (var items in allProducts[prductMenu.value][brands]) {
+//             // console.log(allProducts[productMenu.value][brands]);
+//             var itemDetailes = allProducts[prductMenu.value][brands][items]
+//             productsContainer.innerHTML += `
+//                 <div class="col">
+//                 <div class="card h-100">
+//                     <img src=${itemDetailes.img} class="card-img-top" alt="${itemDetailes.name}">
+//                 <div class="card-body">
+    
+//                 <h5 class="card-title">${itemDetailes.name}</h5>
+//                 <p class="card-text">${itemDetailes.discription}</p>
+//                 <nav aria-label="breadcrumb">
+//                     <ol class="breadcrumb">
+//                     <li class="breadcrumb-item active" aria-current="page">${brands.toUpperCase()}</li>
+//                     </ol>
+//                 </nav>
+//             <div class="card-footer">
+//                 <small class="text-body-secondary d-flex flex-md-column justify-content-between">
+//                     <span class="mt-2">Price: Rs. ${itemDetailes.price}/- </span>
+//                     <button class="btn btn-success">Add To Cart</button>
+//                 </small>
+//             </div>
+//         </div>
+//     </div>
+//   </div>`
+//         }
+
+//     }
+// }
+
+// function filterBrands(brand) {
+//     // console.log("brands", brand);
+//     productsContainer.innerHTML = ""
+//     for (var items in allProducts[productMenu.value][brand]) {
+//         // console.log(items);
+//         var itemDetails = allProducts[productMenu.value][brand][items]
+//         productsContainer.innerHTML += `
+//                 <div class="col">
+//     <div class="card h-100">
+//       <img src=${itemDetails.src} class="card-img-top" alt="${itemDetails.name}">
+//       <div class="card-body">
+    
+//         <h5 class="card-title">${itemDetails.name}</h5>
+//         <p class="card-text">${itemDetails.description}</p>
+//           <nav aria-label="breadcrumb">
+//   <ol class="breadcrumb">
+//     <li class="breadcrumb-item active" aria-current="page">${brand.toUpperCase()}</li>
+//   </ol>
+// </nav>
+//          <div class="card-footer">
+//         <small class="text-body-secondary d-flexflex-md-column justify-content-between">
+//             <span class="mt-2">Price: Rs. ${itemDetails.price}/- </span>
+//             <button class="btn btn-success">Add To Cart</button>
+//         </small>
+//       </div>
+//       </div>
+//     </div>
+//   </div>`
+//     }
+
+// }
+
+
+
+
+
 
 
 
